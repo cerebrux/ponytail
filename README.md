@@ -1,3 +1,19 @@
+```text
+          ▄██▄
+         ██████          ____                   _        _ _
+        ███▀▀███        |  _ \ ___  _ __  _   _| |_ __ _(_) |
+       ███    ███       | |_) / _ \| '_ \| | | | __/ _` | | |
+      ███      ███      |  __/ (_) | | | | |_| | || (_| | | |
+     ▀▀▀        ▀▀▀     |_|   \___/|_| |_|\__, |\__\__,_|_|_|
+      ░▒▓▓▓▓▓▓▓▓▒░                        |___/
+       ▄▓▓▓▓▓▓▓▓▄
+     ▄▓▀  __  __ ▀▓▄
+    ▓─│ (◉)──(◉) │       [ lazy senior dev mode · Antigravity ]
+   ▐▌ │    ──    │       He says nothing. He writes one line. It works.
+   ░   \  .  .  /
+        ╰──────╯
+```
+
 # Ponytail for Antigravity
 
 > Lazy senior dev mode for Google Antigravity: the smallest change that fully solves the task, without cutting validation, error handling, security, or tests.
